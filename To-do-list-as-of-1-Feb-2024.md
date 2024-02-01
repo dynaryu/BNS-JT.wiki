@@ -1,4 +1,4 @@
--. Change B matrix, remove the requirement of B 
--. remove the requirement of p and q for cpms
--. mcsproduct
--. test tidy-up
+- Change B matrix, remove the requirement of B 
+- remove the requirement of p and q for cpms
+- mcsproduct
+- test tidy-up
